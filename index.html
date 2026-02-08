@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ShadowGuard VPN — Локальный кабинет</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#05030a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header & Navigation -->
+<header class="header" role="banner">
+    <nav class="navbar">
+        <div class="navbar-brand" data-nav="home" role="button" tabindex="0">
+            <div class="logo-icon">Ψ</div>
+            <div class="logo-text">
+                <div class="logo-title">ShadowGuard</div>
+                <div class="logo-sub">VPN</div>
+            </div>
+        </div>
+        
+        <nav class="navbar-menu">
+            <a class="navbar-link" data-nav="home" href="#home">Главная</a>
+            <a class="navbar-link" data-nav="keys" href="#keys">IP Ключи</a>
+            <a class="navbar-link" data-nav="login" href="#login">Вход</a>
+            <a class="navbar-link" data-nav="register" href="#register">Регистрация</a>
+            <a class="navbar-link" data-nav="dashboard" href="#dashboard">Кабинет</a>
+        </nav>
+        
+        <div class="navbar-actions">
+            <button class="btn btn-outline" data-nav="login">Войти</button>
+            <button class="btn btn-primary" data-nav="register">Регистрация</button>
+        </div>
+        
+        <button class="navbar-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </nav>
+    
+    <div class="navbar-drawer" id="navDrawer">
+        <nav class="navbar-drawer-menu">
+            <a class="navbar-drawer-link" data-nav="home">Главная</a>
+            <a class="navbar-drawer-link" data-nav="keys">IP Ключи</a>
+            <a class="navbar-drawer-link" data-nav="login">Вход</a>
+            <a class="navbar-drawer-link" data-nav="register">Регистрация</a>
+            <a class="navbar-drawer-link" data-nav="dashboard">Кабинет</a>
+        </nav>
+        <div class="navbar-drawer-actions">
+            <button class="btn btn-outline w-100" data-nav="login">Войти</button>
+            <button class="btn btn-primary w-100" data-nav="register">Регистрация</button>
+        </div>
+    </div>
+</header>
+
+<div class="navbar-overlay" id="navOverlay"></div>
+
+<main class="main">
+
+    <!-- HOME PAGE -->
+    <section id="page-home" class="page page-active">
+        <section class="hero">
+            <div class="hero-left">
+                <div class="pill">
+                    <span class="pill-dot"></span>
+                    <span class="pill-strong">Шифрование трафика</span>
+                    <span>+ мониторинг доступности</span>
+                </div>
+                <h1 class="hero-title">
+                    Фиолетовый щит для ваших<br><span class="text-gradient">соединений и серверов</span>
+                </h1>
+                <p class="hero-description">
+                    ShadowGuard VPN шифрует трафик, следит за доступностью узлов и показывает пинг в одном личном кабинете — без сложной настройки.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-lg" data-nav="register">Начать бесплатно</button>
+                    <button class="btn btn-outline btn-lg" data-nav="login">У меня уже есть аккаунт</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-icon">⚡</span>
+                        <span class="hero-stat-text">До 10 Гбит/с</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-icon">🛡️</span>
+                        <span class="hero-stat-text">VLESS / Reality</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-icon">🌍</span>
+                        <span class="hero-stat-text">40+ гео‑локаций</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-right">
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div>
+                            <div class="hero-card-title">Статус сети</div>
+                        </div>
+                        <div class="hero-card-badge">
+                            <span class="badge-dot"></span>
+                            12 серверов онлайн
+                        </div>
+                    </div>
+                    
+                    <div class="hero-card-content">
+                        <div class="hero-card-row">
+                            <div>
+                                <div class="hero-card-label">Текущий узел</div>
+                                <div class="hero-card-value">fra-core-01.shadowguard.net</div>
+                            </div>
+                            <div class="status-indicator">
+                                <span class="status-dot online"></span>
+                                Online
+                            </div>
+                        </div>
+                        
+                        <div class="hero-card-grid">
+                            <div class="hero-card-item">
+                                <div class="hero-card-item-label">Пинг</div>
+                                <div class="hero-card-item-value">18 ms</div>
+                                <div class="hero-card-item-subtitle">Франкфурт</div>
+                            </div>
+                            <div class="hero-card-item">
+                                <div class="hero-card-item-label">Скорость</div>
+                                <div class="hero-card-item-value">710 Мбит/с</div>
+                                <div class="hero-card-item-subtitle">WireGuard</div>
+                            </div>
+                            <div class="hero-card-item">
+                                <div class="hero-card-item-label">Конфиг</div>
+                                <div class="hero-card-item-value">VLESS</div>
+                                <div class="hero-card-item-subtitle">TLS 1.3</div>
+                            </div>
+                            <div class="hero-card-item">
+                                <div class="hero-card-item-label">Проверка</div>
+                                <div class="hero-card-item-value">каждые 30 сек</div>
+                                <div class="hero-card-item-subtitle">Health‑check</div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-card-footer">
+                            <span>Последняя проверка: 1.2 сек назад</span>
+                            <span>99.997% аптайм за 30 дней</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-card-glow"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Features -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Зачем вам ShadowGuard VPN</h2>
+                <p class="section-subtitle">Не просто туннель. Это единая точка контроля: от генерации конфигов до мониторинга доступности.</p>
+            </div>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3 class="feature-title">Шифрование без компромиссов</h3>
+                    <p class="feature-text">Современные протоколы, VLESS / Reality, TLS 1.3 для защиты трафика в агрессивных сетях.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📡</div>
+                    <h3 class="feature-title">Мониторинг доступности</h3>
+                    <p class="feature-text">Health‑checks, статус онлайн/офлайн, история проверок и уведомления о деградации.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">⚙️</div>
+                    <h3 class="feature-title">Генерация конфигов</h3>
+                    <p class="feature-text">Автоматическая генерация VLESS конфигов, готовых к импорту. Копирование в один клик.</p>
+                </article>
+            </div>
+        </section>
+    </section>
+
+    <!-- LOGIN PAGE -->
+    <section id="page-login" class="page">
+        <div class="auth-container">
+            <div class="auth-card">
+                <h2 class="auth-title">Вход в аккаунт</h2>
+                <p class="auth-subtitle">Введите ваши учётные данные</p>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPass">Пароль</label>
+                        <input type="password" id="loginPass" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Войти</button>
+                </form>
+                <p class="auth-footer">Нет аккаунта? <button class="btn-link" data-nav="register">Зарегистрируйтесь</button></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGISTER PAGE -->
+    <section id="page-register" class="page">
+        <div class="auth-container">
+            <div class="auth-card">
+                <h2 class="auth-title">Регистрация</h2>
+                <p class="auth-subtitle">Создайте локальный аккаунт</p>
+                <form id="regForm">
+                    <div class="form-group">
+                        <label for="regEmail">Email</label>
+                        <input type="email" id="regEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPass">Пароль</label>
+                        <input type="password" id="regPass" minlength="6" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Создать аккаунт</button>
+                </form>
+                <p class="auth-footer">Уже есть аккаунт? <button class="btn-link" data-nav="login">Войдите</button></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DASHBOARD PAGE -->
+    <section id="page-dashboard" class="page">
+        <div class="dashboard-header">
+            <div>
+                <h2 class="section-title">Личный кабинет</h2>
+                <p class="section-subtitle">Управляйте серверами, генерируйте конфиги, проверяйте скорость</p>
+            </div>
+            <button class="btn btn-outline" id="btnLogout">🚪 Выйти</button>
+        </div>
+        
+        <div class="dashboard-grid">
+            <!-- Profile -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <h3 class="card-title">Профиль</h3>
+                </div>
+                <div class="card-body">
+                    <div class="profile-item">
+                        <span class="profile-label">Email:</span>
+                        <span class="profile-value" id="profileEmail">—</span>
+                    </div>
+                    <div class="profile-item">
+                        <span class="profile-label">Статус:</span>
+                        <span class="badge badge-online">
+                            <span class="badge-dot"></span>Активен
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Servers -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <h3 class="card-title">Серверы</h3>
+                    <button class="btn btn-outline btn-sm" id="btnCheckAll">↻ Проверить</button>
+                </div>
+                
+                <div class="card-filters">
+                    <input type="text" id="searchInput" class="filter-input" placeholder="Поиск...">
+                    <select id="statusFilter" class="filter-input">
+                        <option value="all">Все</option>
+                        <option value="online">Онлайн</option>
+                        <option value="offline">Офлайн</option>
+                    </select>
+                </div>
+                
+                <!-- Desktop Table -->
+                <div class="table-wrapper">
+                    <table class="servers-table" id="serversTable">
+                        <thead>
+                            <tr>
+                                <th>Сервер</th>
+                                <th>Город</th>
+                                <th>Статус</th>
+                                <th>Пинг</th>
+                                <th>Скорость</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+                
+                <!-- Mobile Cards -->
+                <div class="servers-cards" id="serversCards"></div>
+            </div>
+            
+            <!-- Config -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <h3 class="card-title">VLESS / Reality конфиг</h3>
+                    <button class="btn btn-outline btn-sm" id="btnGenerate">⚡ Генерировать</button>
+                </div>
+                <div class="card-body">
+                    <textarea id="configArea" class="config-textarea" placeholder="Нажмите «Генерировать»" readonly></textarea>
+                    <div class="config-actions">
+                        <button class="btn btn-outline w-100" id="btnCopy">📋 Копировать</button>
+                        <button class="btn btn-primary w-100" id="btnFakeSpeed">⚙️ Проверить скорость</button>
+                    </div>
+                    <div class="speed-section">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="speedProgress"></div>
+                        </div>
+                        <p class="speed-label">Скорость: <span id="speedLabel">—</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IP KEYS PAGE -->
+    <section id="page-keys" class="page">
+        <section class="keys-hero">
+            <div class="keys-hero-content">
+                <div class="pill">
+                    <span class="pill-dot"></span>
+                    <span class="pill-label">Выделенные IP‑адреса</span>
+                </div>
+                <h1 class="hero-title">
+                    IP‑ключи для<br><span class="text-gradient">максимальной стабильности</span>
+                </h1>
+                <p class="hero-description">
+                    Получите выделенный IP для максимальной стабильности. Один ключ — один адрес с неограниченным использованием.
+                </p>
+                <div class="keys-stats">
+                    <div class="keys-stat">
+                        <span class="keys-stat-value">40+</span>
+                        <span class="keys-stat-label">Локаций</span>
+                    </div>
+                    <div class="keys-stat">
+                        <span class="keys-stat-value">∞</span>
+                        <span class="keys-stat-label">Трафика</span>
+                    </div>
+                    <div class="keys-stat">
+                        <span class="keys-stat-value">99.99%</span>
+                        <span class="keys-stat-label">Аптайм</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Pricing -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Тарифные планы</h2>
+                <p class="section-subtitle">Выберите подходящий пакет IP‑адресов</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-icon">🔑</div>
+                    <h3 class="pricing-name">Starter</h3>
+                    <div class="pricing-period">30 дней</div>
+                    <div class="pricing-price">
+                        <span class="price-amount">$4.99</span>
+                        <span class="price-period">/месяц</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 1 IP адрес</li>
+                        <li>✓ Неограниченный трафик</li>
+                        <li>✓ HTTP/HTTPS поддержка</li>
+                        <li>✓ Email поддержка</li>
+                        <li>✗ VIP поддержка</li>
+                    </ul>
+                    <button class="btn btn-outline w-100 pricing-btn" data-plan="starter">Купить ключ</button>
+                </div>
+                
+                <div class="pricing-card pricing-card-featured">
+                    <div class="pricing-badge">Популярный</div>
+                    <div class="pricing-icon">⚡</div>
+                    <h3 class="pricing-name">Professional</h3>
+                    <div class="pricing-period">90 дней</div>
+                    <div class="pricing-price">
+                        <span class="price-amount">$12.99</span>
+                        <span class="price-period">/квартал</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 3 IP адреса</li>
+                        <li>✓ Неограниченный трафик</li>
+                        <li>✓ HTTP/HTTPS/SOCKS5</li>
+                        <li>✓ VIP поддержка</li>
+                        <li>✓ Смена IP 2x в день</li>
+                    </ul>
+                    <button class="btn btn-primary w-100 pricing-btn" data-plan="professional">Купить ключ</button>
+                </div>
+                
+                <div class="pricing-card">
+                    <div class="pricing-icon">👑</div>
+                    <h3 class="pricing-name">Enterprise</h3>
+                    <div class="pricing-period">180 дней</div>
+                    <div class="pricing-price">
+                        <span class="price-amount">$24.99</span>
+                        <span class="price-period">/полугодие</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 10 IP адресов</li>
+                        <li>✓ Неограниченный трафик</li>
+                        <li>✓ Все протоколы</li>
+                        <li>✓ VIP 24/7</li>
+                        <li>✓ Неограниченная смена</li>
+                    </ul>
+                    <button class="btn btn-outline w-100 pricing-btn" data-plan="enterprise">Купить ключ</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Features -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Зачем нужны IP-ключи</h2>
+                <p class="section-subtitle">Выделенный IP — это ваша личная линия без конфликтов</p>
+            </div>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3 class="feature-title">Глобальное покрытие</h3>
+                    <p class="feature-text">IP‑адреса со всего мира: США, Европа, Азия, Австралия.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <h3 class="feature-title">Надёжность</h3>
+                    <p class="feature-text">Выделенный IP не будет заблокирован. Полная независимость.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">⚙️</div>
+                    <h3 class="feature-title">Полный контроль</h3>
+                    <p class="feature-text">Управляйте ключами, смотрите логи, вращайте IP в кабинете.</p>
+                </article>
+            </div>
+        </section>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-content">
+        <div>© 2026 ShadowGuard VPN. Локальное демо.</div>
+        <nav class="footer-links">
+            <a data-nav="home">Главная</a>
+            <a data-nav="keys">IP Ключи</a>
+            <a data-nav="login">Вход</a>
+            <a data-nav="register">Регистрация</a>
+            <a data-nav="dashboard">Кабинет</a>
+        </nav>
+    </div>
+</footer>
+
+<!-- Notifications -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- Modal -->
+<div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+        <div class="modal-header">
+            <div class="modal-title" id="modalTitle">Модальное окно</div>
+            <button class="modal-close" id="modalClose">&times;</button>
+        </div>
+        <div class="modal-body" id="modalBody">Текст модального окна.</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
